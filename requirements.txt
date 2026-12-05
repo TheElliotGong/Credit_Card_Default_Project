@@ -3,6 +3,7 @@ numpy>=2.5
 pandas>=3.0
 scikit-learn>=1.9
 scipy>=1.18
+matplotlib>=3.10                  # ROC curves and feature-importance plots
 
 # Dataset loading
 kagglehub[pandas-datasets]>=1.0   # download from Kaggle
